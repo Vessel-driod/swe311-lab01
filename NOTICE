@@ -1,0 +1,11 @@
+SWE311-LAB01
+
+This project is licensed under the Apache License, Version 2.0.
+
+This project uses the following third-party open-source dependencies:
+
+- Express
+- Lodash
+- MySQL2
+
+Each third-party dependency remains subject to its own license terms and copyright notices. Please refer to the respective package license files for details.
