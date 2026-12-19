@@ -162,6 +162,4 @@ The project also includes Apache 2.0 licensing documentation and an SPDX identif
 
 ## 8. GitHub Repository
 
-Repository URL: To be added after uploading the project to GitHub.
-
-SPDX Verification: Pending final verification of all project source files.
+Repository URL: .https://github.com/Vessel-driod/swe311-lab01.git
